@@ -36,3 +36,33 @@ Prithviraj Pore
 
 ### Project Status
 Version 1.0 - Initial implementation completed.
+
+## Project 2: Python Network Port Scanner
+### Overview
+A Python-based network security tool that checks TCP port connectivity on localhost.
+
+### Technologies Used
+- Python 3
+- Socket Programming
+- TCP/IP Networking
+- GitHub Codespaces
+### Features
+- Scans selected TCP ports
+- Checks localhost (127.0.0.1)
+- Identifies ports accepting connections
+- Displays connection results
+- Handles socket errors
+### How to Run
+Run the following command:
+
+python network_port_scanner.py
+### Test Results
+- Localhost scanning: Passed
+- Six TCP ports checked: Passed
+- Program execution: Passed
+- Python errors: None observed
+### Security Note
+This project is intended for educational purposes. Only scan systems you own or have permission to test.
+
+### Project Status
+Version 1.0 - Initial implementation completed.
