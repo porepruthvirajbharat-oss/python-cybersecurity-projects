@@ -120,3 +120,64 @@ This project uses synthetic security logs for educational purposes. Repeated fai
 
 ### Project Status
 Version 1.0 - Initial implementation completed.
+
+## Project 4: Python File Integrity Monitor
+
+### Overview
+A Python-based cybersecurity tool designed to monitor files and detect modifications using cryptographic hashing techniques.
+
+The application creates a baseline of monitored files and compares their current state against the stored baseline to identify changes.
+
+### Technologies Used
+- Python 3
+- File Hashing
+- File Integrity Monitoring
+- JSON
+- File System Operations
+- GitHub Codespaces
+
+### Features
+- Creates a baseline of monitored files
+- Calculates file hashes
+- Detects file modifications
+- Compares current files against baseline records
+- Generates file integrity reports
+- Supports basic security monitoring
+
+### How to Run
+Run the following command:
+
+python file_integrity_monitor.py
+
+### Application Menu
+- Create Baseline
+- Check File Integrity
+
+### Test Results
+Baseline creation: Passed
+File modification detection: Passed
+Integrity verification: Passed
+Python execution: Passed
+
+### Security Applications
+- File Integrity Monitoring
+- Unauthorized Change Detection
+- Security Auditing
+- System Monitoring
+- Incident Investigation
+
+### Security Note
+This project is intended for educational purposes.
+
+File modifications indicate changes to monitored content but do not necessarily represent malicious or unauthorized activity.
+
+### Future Improvements
+- Real-time file monitoring
+- Automated integrity checks
+- Email notifications
+- File change history
+- Security dashboard integration
+- SIEM integration
+
+### Project Status
+Version 1.0 - Initial implementation completed.
