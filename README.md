@@ -23,10 +23,9 @@ Run the following command:
 
 python password_strength_checker.py
 ### Test Results
-     Test	      Result
-Weak Password	  Passed
-Moderate Password Passed
-Strong Password	  Passed
+- Weak Password: Passed
+- Moderate Password: Passed
+- Strong Password: Passed
 ### Future Improvements
 - Password improvement suggestions
 - Common password detection
